@@ -1,4 +1,135 @@
-## 기다릴개 서버 깃허브에 오신 것을 환영합니다!~!
+# Project
+
+SOPT 23rd Appjam 기다릴개 서버 프로젝트
+
+
+
+## Project spec 정보
+
+Springboot Project
+
+자바 버전 : JAVA 8
+ORM 기술 : Hibernate JPA
+
+..
+
+
+
+
+
+## 서버 정보
+
+|             | 역할                  | 도메인                                            |
+| ----------- | --------------------- | ------------------------------------------------- |
+| **aws ec2** | API 애플리케이션 서버 | 13.124.201.59                                     |
+| **aws rds** | DB 서버               | rsh.cpcceaqwm3sy.ap-northeast-2.rds.amazonaws.com |
+
+
+
+
+
+## 배포 단계 (1차 스펙)
+
+#### 1. ec2 접속
+
+```cmd
+ssh -i "keyfile" ec2-user@13.124.201.59
+```
+
+
+
+#### 2. 파일전송
+
+```cmd
+scp -i "keyfile" "전송할 파일" ec2-user@13.124.201.59:~/
+```
+
+
+
+#### 3. jar 실행
+
+```cmd
+java -jar "파일명"
+```
+
+
+
+## Log 설정
+
+### logback 사용
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <include resource="org/springframework/boot/logging/logback/base.xml"/>
+
+    <appender name="dailyRollingFileAppender" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <prudent>true</prudent>
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>./log/dowadog.%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+        <filter class="ch.qos.logback.classic.filter.ThresholdFilter">
+            <level>DEBUG</level>
+        </filter>
+
+        <encoder>
+            <pattern>%d{yyyy:MM:dd HH:mm:ss.SSS} %-5level --- [%thread] %logger{35} : %msg %n</pattern>
+        </encoder>
+    </appender>
+
+    <logger name="org.springframework.web" level="INFO"/>
+    <logger name="com.sopt.dowadog" level="INFO"/>
+    <logger name="org.hibernate.sql" level="ERROR"/>
+
+    <root level="INFO">
+        <appender-ref ref="dailyRollingFileAppender" />
+    </root>
+</configuration>
+```
+
+- maxHistory : 30일
+- Logging 수준 : Debug 이상만 세팅(전역), 각 패키지별 Logging 수준 별도 세팅
+
+
+
+
+
+# Ehcache
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<ehcache xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="ehcache.xsd"
+         updateCheck="true" monitoring="autodetect"
+         dynamicConfig="true">
+
+    <defaultCache
+            maxElementsInMemory="10000"
+            eternal="false"
+            timeToIdleSeconds="120"
+            timeToLiveSeconds="120"
+            memoryStoreEvictionPolicy="LRU"
+            overflowToDisk="false"/>
+
+    <cache name="snapshotData"
+           maxElementsInMemory="10000"
+           eternal="false"
+           maxEntriesLocalHeap="10000"
+           maxEntriesLocalDisk="10000"
+           diskSpoolBufferSizeMB="20"
+           timeToLiveSeconds="600"
+           memoryStoreEvictionPolicy="LRU"
+           overflowToDisk="false"
+           transactionalMode="off">
+    </cache>
+</ehcache>
+```
+
+- defaultCache : 기본 캐시설정 (@Cacheable만 사용시) 
+- snapshotData : 공공데이터 조회의 경우 스케줄러를 이용한 스냅샷 데이터이므로 매번 조회하는데 연산을 쓰지 않아도 됨. 이러한 부분에 리소스를 줄이기 위해 ehCache 적용
+- 공공데이터 갱신에는 10000건 이하정도의 데이터 객체가 delete/insert 되므로 메모리에저장하는 객체 수 제한을 10000으로 정하였고, 5분의 갱신주기를 가지게끔 하였음. ( delete/insert 사이 과정에 의한 데이터 불일치 가능성때문에 큰 폭으로 설정하지 않음 )
+
 ---
 ### 기다릴개 서버 API명세서
 BASE URL : waitforudog.ml
