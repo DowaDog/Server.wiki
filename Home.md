@@ -125,11 +125,42 @@ java -jar "파일명"
 ## BASE URL : waitforudog.ml
 
 - 회원가입
-- 로그인 
+     - [ID 중복검사](https://github.com/DowaDog/Server/wiki/ID-%EC%A4%91%EB%B3%B5-%EA%B2%80%EC%82%AC#wiki-pages-box)
+     - [Email 중복검사](https://github.com/DowaDog/Server/wiki/Email-%EC%A4%91%EB%B3%B5-%EA%B2%80%EC%82%AC)
+     - [회원가입](https://github.com/DowaDog/Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+- 로그인
+     - [로그인](https://github.com/DowaDog/Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+     - [JWT 토큰 리프레쉬](https://github.com/DowaDog/Server/wiki/JWT-%ED%86%A0%ED%81%B0-%EB%A6%AC%ED%94%84%EB%A0%88%EC%89%AC)
 - 컨텐츠
+     - [카드뉴스 상식 리스트 조회](https://github.com/DowaDog/Server/wiki/%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4-%EC%83%81%EC%8B%9D-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+     - [카드뉴스 교육 리스트 조회](https://github.com/DowaDog/Server/wiki/%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4-%EA%B5%90%EC%9C%A1-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+     - [카드뉴스 컨텐츠 상세 조회](https://github.com/DowaDog/Server/wiki/%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4-%EC%BB%A8%ED%85%90%EC%B8%A0-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
+     - [카드뉴스 스크랩](https://github.com/DowaDog/Server/wiki/%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4-%EC%8A%A4%ED%81%AC%EB%9E%A9)
+     - [카드뉴스 교육이수 여부 등록](https://github.com/DowaDog/Server/wiki/%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4-%EA%B5%90%EC%9C%A1%EC%9D%B4%EC%88%98-%EC%97%AC%EB%B6%80-%EB%93%B1%EB%A1%9D)
 - 커뮤니티
+     - [커뮤니티 글 리스트 조회](https://github.com/DowaDog/Server/wiki/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%EA%B8%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+     - [커뮤니티 글 상세조회](https://github.com/DowaDog/Server/wiki/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%EA%B8%80-%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C)
+     - [커뮤니티 글 생성](https://github.com/DowaDog/Server/wiki/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%EA%B8%80-%EC%83%9D%EC%84%B1)
+     - [커뮤니티 글 수정](https://github.com/DowaDog/Server/wiki/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%EA%B8%80-%EC%88%98%EC%A0%95)
+     - [커뮤니티 글 삭제](https://github.com/DowaDog/Server/wiki/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%EA%B8%80-%EC%82%AD%EC%A0%9C)
+     - [특정 커뮤니티 글의 댓글 작성](https://github.com/DowaDog/Server/wiki/%ED%8A%B9%EC%A0%95-%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%EA%B8%80%EC%9D%98-%EB%8C%93%EA%B8%80-%EC%9E%91%EC%84%B1)
+     - [특정 커뮤니티 글의 댓글 리스트 조회](https://github.com/DowaDog/Server/wiki/%ED%8A%B9%EC%A0%95-%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%EA%B8%80%EC%9D%98-%EB%8C%93%EA%B8%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+     - [댓글 수정](https://github.com/DowaDog/Server/wiki/%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95)
+     - [댓글 삭제](https://github.com/DowaDog/Server/wiki/%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C)
 - 유기동물
+     - [(검색,스토리,필터)유기 동물 리스트 조회]()
+     - [긴급 유기동물 조회]
+     - [유기동물 상세정보 조회]
+     - [입양하기 해시태그 검색]
+     - [유기동물 좋아요 추가/취소]
 - 신청서
+     - [직접신청]
+     - [온라인신청]
 - 마이페이지
+     - []
+     - []
+     - []
+     - []
+     - []
 - 메인페이지
 
