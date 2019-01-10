@@ -11,11 +11,6 @@ Springboot Project
 자바 버전 : JAVA 8
 ORM 기술 : Hibernate JPA
 
-..
-
-
-
-
 
 ## 서버 정보
 
@@ -23,9 +18,6 @@ ORM 기술 : Hibernate JPA
 | ----------- | --------------------- | ------------------------------------------------- |
 | **aws ec2** | API 애플리케이션 서버 | 13.124.201.59                                     |
 | **aws rds** | DB 서버               | rsh.cpcceaqwm3sy.ap-northeast-2.rds.amazonaws.com |
-
-
-
 
 
 ## 배포 단계 (1차 스펙)
