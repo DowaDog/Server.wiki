@@ -123,6 +123,9 @@ java -jar "파일명"
 - 공공데이터 갱신에는 10000건 이하정도의 데이터 객체가 delete/insert 되므로 메모리에저장하는 객체 수 제한을 10000으로 정하였고, 5분의 갱신주기를 가지게끔 하였음. ( delete/insert 사이 과정에 의한 데이터 불일치 가능성때문에 큰 폭으로 설정하지 않음 )
 
 ## BASE URL : waitforudog.ml
+## 보호소용 웹사이트 : http://waitforudog.ml:8080/care/login.html
+
+
 
 - 회원가입
      - [ID 중복검사](https://github.com/DowaDog/Server/wiki/ID-%EC%A4%91%EB%B3%B5-%EA%B2%80%EC%82%AC#wiki-pages-box)
