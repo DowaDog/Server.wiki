@@ -1,10 +1,10 @@
-# Project
+## ● Project
 
 SOPT 23rd Appjam 기다릴개 서버 프로젝트
 
 
 
-# Project spec 정보
+## ● Project spec 정보
 
 Springboot Project
 
@@ -12,7 +12,7 @@ Springboot Project
 ORM 기술 : Hibernate JPA
 
 
-# 서버 정보
+## ● 서버 정보
 
 |             | 역할                  | 도메인                                            |
 | ----------- | --------------------- | ------------------------------------------------- |
@@ -20,7 +20,7 @@ ORM 기술 : Hibernate JPA
 | **aws rds** | DB 서버               | rsh.cpcceaqwm3sy.ap-northeast-2.rds.amazonaws.com |
 
 
-# 배포 단계 (1차 스펙)
+## ● 배포 단계 (1차 스펙)
 
 ### 1. ec2 접속
 
@@ -46,7 +46,7 @@ java -jar "파일명"
 
 
 
-# Log 설정
+## ● Log 설정
 
 ### logback 사용
 
@@ -87,7 +87,7 @@ java -jar "파일명"
 
 
 
-# Ehcache
+## ● Ehcache
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -122,21 +122,14 @@ java -jar "파일명"
 - snapshotData : 공공데이터 조회의 경우 스케줄러를 이용한 스냅샷 데이터이므로 매번 조회하는데 연산을 쓰지 않아도 됨. 이러한 부분에 리소스를 줄이기 위해 ehCache 적용
 - 공공데이터 갱신에는 10000건 이하정도의 데이터 객체가 delete/insert 되므로 메모리에저장하는 객체 수 제한을 10000으로 정하였고, 5분의 갱신주기를 가지게끔 하였음. ( delete/insert 사이 과정에 의한 데이터 불일치 가능성때문에 큰 폭으로 설정하지 않음 )
 
-# BASE URL : waitforudog.ml
+## ● BASE URL
+waitforudog.ml
+
+## ● 보호소용 웹사이트
+http://waitforudog.ml:8080/care/login.html
 
 
-
-
-
-
-
-# 보호소용 웹사이트 : http://waitforudog.ml:8080/care/login.html
-
-
-
-
-
-# 기다릴개 서버 API
+## ● 기다릴개 서버 API
 
 
 - 회원가입
