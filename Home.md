@@ -145,7 +145,7 @@ java -jar "파일명"
 2) @JsonIdentityInfo(generator = ObjectIdGenerators.PropertyGenerator.class, property = "id", scope=Animal.class
 다음과 같은 방법은 Jackson이 기존의 id 값을 속성으로 잡고 독립적인 scope를 정해서 데이터를 가져올 수 있도록 하였다.
 
-### ec2에 spring 내장 톰캣을 이용해서 jar파일로 실행되는 프로젝트에 letsencrypt로 https 설정하기
+### 4. ec2에 spring 내장 톰캣을 이용해서 jar파일로 실행되는 프로젝트에 letsencrypt로 https 설정하기
 #### 문제 발생
 
 문제 1 : Self-Certificated된 인증서의 문제 문제 2 : 스프링의 내장 톰캣에 적용하는 방법
