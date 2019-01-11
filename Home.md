@@ -124,8 +124,8 @@ java -jar "파일명"
 
 ## ● 어노테이션 추가적 사용 설명
 
-### @Scheduled
-### @Asyn
+### 1. @Scheduled
+### 2. @Asyn
 
 - 스프링내에서 별도의 쓰레드에서 실행되면서 비동기로 실행하도록 한다.
 - 이 프로젝트 내에서는 fcm을 사용하기 위해서 사용되었다.
@@ -134,8 +134,8 @@ java -jar "파일명"
 2. 같은 클래스 안에서 async 메소드를 호출하는 셀프 호출의 경우 작동하지 않는다.
 3. 기본적으로 리턴 타입이 없는 메소드의 경우 void 로 처리하지만 리턴타입이 있는 경우 Future 객체에 실체 리턴값 넣어서 리턴타입이 있는 메소드로 적용함
 4. Application 클래스에 @EnableAsync를 추가해준다.
-### @OneToMany 와 @ManyToOne의 어노테이션 사용으로 인한 무한참조
-해결방법
+### 3. @OneToMany 와 @ManyToOne의 어노테이션 사용으로 인한 무한참조
+-해결방법
 도메인 클래스 상단에 다음과 같은 어노테이션 붙이기
 1) @JsonIdentityInfo(generator= ObjectIdGenerators.IntSequenceGenerator.class, property="@id")
 
