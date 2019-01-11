@@ -157,10 +157,10 @@ java -jar "파일명"
 문제 2에 대한 해답 : letsencrypt를 통해 발급받은 인증서를 spring의 내장톰캣에 붙여보려는 시도를 해봤으나 성공하지 못해서 찾아낸 방법이 앞에 외장proxy서버를 두고 외장 proxy서버 뒤에 우리의 WAS서버를 위치하게 해서 요청을 redirect받는 방식을 이용했다. nginx 서버에 ssl 설정을 해두고 443포트를 열어두었다. 그리고 80포트로 오는 요청을 443포트로 전환해서 오게만들고, 443포트로 받은 요청을 뒤에 위치해잇는 WAS서버의 8080포트로 redirect하는 방식으로 https를 우리의 WAS서버에 적용하는 것에 성공했다.
 
 ## ● BASE URL
-waitforudog.ml
+https://waitforudog.ml
 
 ## ● 보호소용 웹사이트
-http://waitforudog.ml:8080/care/login.html
+https://waitforudog.ml/care/login.html
 
 
 ## ● 기다릴개 서버 API
