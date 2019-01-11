@@ -148,7 +148,8 @@ java -jar "파일명"
 ### 4. ec2에 spring 내장 톰캣을 이용해서 jar파일로 실행되는 프로젝트에 letsencrypt로 https 설정하기
 #### 문제 발생
 
-문제 1 : Self-Certificated된 인증서의 문제 문제 2 : 스프링의 내장 톰캣에 적용하는 방법
+문제 1 : Self-Certificated된 인증서의 문제 
+문제 2 : 스프링의 내장 톰캣에 적용하는 방법
 
 #### 해결방안
 
