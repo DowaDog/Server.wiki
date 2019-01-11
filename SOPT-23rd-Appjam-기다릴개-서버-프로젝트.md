@@ -128,7 +128,7 @@ java -jar "파일명"
 
 ## 보호소용 웹사이트 : http://waitforudog.ml:8080/care/login.html
 
-
+## 기다릴개 서버 API
 
 - 회원가입
      - [ID 중복검사](https://github.com/DowaDog/Server/wiki/ID-%EC%A4%91%EB%B3%B5-%EA%B2%80%EC%82%AC#wiki-pages-box)
