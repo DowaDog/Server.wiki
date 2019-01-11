@@ -157,7 +157,21 @@ java -jar "파일명"
 문제 1에 대한 해답 : 최초에 시도했던 방법으로, local에 직접 trust-group을 만들고 keytool을 이용해서 나 스스로 인증된 certification파일을 만들어서 이를 통해 스스로 인증된 https 통신을 시도하는 방식이다. 이 방식의 경우 spring의 내장 톰캣에 직접 붙일 수 있었고, application.properties 파일에 ssl관련 설정을 넣어주면 작동하는 방식이었기 때문에 굉장히 편리했지만 외부에서 접근하지 못했다. 그래서 우선 Self-Certification 문제를 해결하기 위해 무료 ssl인증서를 발급해주는 letsencrypt를 이용해서 인증서를 발급받아서 처리하는 것을 시도했다. 공인 인증된 trust-group을 통해 발급받은 인증서이기 때문에 외부에서도 접근할 수 있었다.
 
 문제 2에 대한 해답 : letsencrypt를 통해 발급받은 인증서를 spring의 내장톰캣에 붙여보려는 시도를 해봤으나 성공하지 못해서 찾아낸 방법이 앞에 외장proxy서버를 두고 외장 proxy서버 뒤에 우리의 WAS서버를 위치하게 해서 요청을 redirect받는 방식을 이용했다. nginx 서버에 ssl 설정을 해두고 443포트를 열어두었다. 그리고 80포트로 오는 요청을 443포트로 전환해서 오게만들고, 443포트로 받은 요청을 뒤에 위치해잇는 WAS서버의 8080포트로 redirect하는 방식으로 https를 우리의 WAS서버에 적용하는 것에 성공했다.
+## ● 패키지 설명
 
+| 패키지 명                    | 간략한 설명                                                  |
+| ---------------------------- | ------------------------------------------------------------ |
+| com.sopt.dowadog.annotation  | 사용자 인증을 위한 어노테이션                                |
+| com.sopt.dowadog.aop         | - 사용자 인증을 위한 어노테이션의 포인트컷 적용 시점(CRUD 중 R을 뺀 나머지에 적용하기 위해 사용) <br/>-보호소 웹 인증에 대한 포인트 컷 적용<br/>-푸시 알람및 신청서에 대한 시스템 사용 히스토리(추후 구현 예정) |
+| com.sopt.dowadog.config      | -jpa 설정 <br/>- restTemplate 사용을 위해 설정<br />-캐시 사용 위한 설정 |
+| com.sopt.dowadog.controller  | 컨트롤러 관련 클래스                                         |
+| com.sopt.dowadog.enumeration | 우편함 종류와 토큰에 대한 expired 기간 지정                  |
+| com.sopt.dowadog.model       | dto, 도메인 관련 클래스                                      |
+| com.sopt.dowadog.repository  | Repository 관련한 클래스                                     |
+| com.sopt.dowadog.scheduler   | 푸시알람과 공공데이터 업뎃을 위한 스케듈러 관련 클래스       |
+| com.sopt.dowadog.service     | 서비스 관련 클래스                                           |
+| com.sopt.dowadog.specifation | 필터와 검색을 위한 criteria 적용 클래스                      |
+| com.sopt.dowadog.util        | fcm 사용을 위한 async 적용한 클래스,단방향/양방향 암호화를 위한 클래스,S3 주소를 위한 클래스, responsemessage와 statuscode를 위한 클래스 |
 ## ● BASE URL
 https://waitforudog.ml
 
