@@ -175,9 +175,9 @@ http://waitforudog.ml:8080/care/login.html
      - [댓글 수정](https://github.com/DowaDog/Server/wiki/%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95)
      - [댓글 삭제](https://github.com/DowaDog/Server/wiki/%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C)
 - A안_공공API 유기동물
-     - [공공API 긴급 유기동물 리스트 조회]
-     - [공공API 유기동물 조건별 검색]
-     - [공공API 유기동물 상세 조회]
+     - [공공API 긴급 유기동물 리스트 조회](https://github.com/DowaDog/Server/wiki/%EA%B3%B5%EA%B3%B5API-%EA%B8%B4%EA%B8%89-%EC%9C%A0%EA%B8%B0%EB%8F%99%EB%AC%BC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+     - [공공API 유기동물 조건별 검색](https://github.com/DowaDog/Server/wiki/%EA%B3%B5%EA%B3%B5API-%EC%9C%A0%EA%B8%B0%EB%8F%99%EB%AC%BC-%EC%A1%B0%EA%B1%B4%EB%B3%84-%EA%B2%80%EC%83%89)
+     - [공공API 유기동물 상세 조회](https://github.com/DowaDog/Server/wiki/%EA%B3%B5%EA%B3%B5API-%EC%9C%A0%EA%B8%B0%EB%8F%99%EB%AC%BC-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
 - 유기동물
      - [(검색,스토리,필터)유기 동물 리스트 조회](https://github.com/DowaDog/Server/wiki/%5B%EA%B2%80%EC%83%89,%EC%8A%A4%ED%86%A0%EB%A6%AC,%ED%95%84%ED%84%B0%5D%EC%9C%A0%EA%B8%B0-%EB%8F%99%EB%AC%BC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
      - [긴급 유기동물 조회](https://github.com/DowaDog/Server/wiki/%EA%B8%B4%EA%B8%89%EC%9C%A0%EA%B8%B0%EB%8F%99%EB%AC%BC-%EC%A1%B0%ED%9A%8C)
