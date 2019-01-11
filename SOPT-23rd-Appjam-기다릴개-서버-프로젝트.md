@@ -22,7 +22,7 @@ ORM 기술 : Hibernate JPA
 
 ## 배포 단계 (1차 스펙)
 
-#### 1. ec2 접속
+### 1. ec2 접속
 
 ```cmd
 ssh -i "keyfile" ec2-user@13.124.201.59
@@ -30,7 +30,7 @@ ssh -i "keyfile" ec2-user@13.124.201.59
 
 
 
-#### 2. 파일전송
+### 2. 파일전송
 
 ```cmd
 scp -i "keyfile" "전송할 파일" ec2-user@13.124.201.59:~/
@@ -38,7 +38,7 @@ scp -i "keyfile" "전송할 파일" ec2-user@13.124.201.59:~/
 
 
 
-#### 3. jar 실행
+### 3. jar 실행
 
 ```cmd
 java -jar "파일명"
@@ -123,6 +123,9 @@ java -jar "파일명"
 - 공공데이터 갱신에는 10000건 이하정도의 데이터 객체가 delete/insert 되므로 메모리에저장하는 객체 수 제한을 10000으로 정하였고, 5분의 갱신주기를 가지게끔 하였음. ( delete/insert 사이 과정에 의한 데이터 불일치 가능성때문에 큰 폭으로 설정하지 않음 )
 
 ## BASE URL : waitforudog.ml
+
+
+
 ## 보호소용 웹사이트 : http://waitforudog.ml:8080/care/login.html
 
 
