@@ -8,7 +8,7 @@
 
 | Parameter | 설명            | 예시             | 값 범위/타입 |
 | --------- | --------------- | ---------------- | ------------ |
-| id        | 검사하고싶은 Id | id=tae@naver.com | string       |
+| id        | 중복검사 하고싶은 Id | id=tae@naver.com | string       |
 
 
 
