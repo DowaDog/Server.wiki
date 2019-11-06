@@ -16,8 +16,10 @@ group: 'it.ozimov', name: 'embedded-redis', version: '0.7.2'
 Redis에서 사용하는 쿼리를 RedisTemplate 이라는 클래스를 사용해서 그대로 사용할 수도 있지만 학습 비용을 최대한 없애고 기존에 JpaRepository를 사용하는 것처럼 Redis 서버와 통신하기 위해 @EnableRedisRepository 와 @RedisHash 애너테이션을 사용했다.
 Redis 서버와 정상적으로 connection이 수립되고, 기능이 동작하는 것을 확인하기 위해 별도의 test를 작성했다.
 <br />
+
 ![image](https://obosa.s3.ap-northeast-2.amazonaws.com/obosa/readme/redis_test.PNG)
 
+<br />
 - **어려웠던 점**
 Redis와 연동되는 repository가 CrudRepository를 extends 해야 하는데, field 값을 기준으로 sorting 해서 결과를 받을 수 있는 findAllByOrderByBidCount() 와 같은 메서드의 경우 JpaRepository에서 제공하기 때문에 사용할 수 없었다.
 ---
