@@ -15,6 +15,7 @@ group: 'it.ozimov', name: 'embedded-redis', version: '0.7.2'
 위 두 dependency를 build.gradle에 추가해 주었다.
 Redis에서 사용하는 쿼리를 RedisTemplate 이라는 클래스를 사용해서 그대로 사용할 수도 있지만 학습 비용을 최대한 없애고 기존에 JpaRepository를 사용하는 것처럼 Redis 서버와 통신하기 위해 @EnableRedisRepository 와 @RedisHash 애너테이션을 사용했다.
 Redis 서버와 정상적으로 connection이 수립되고, 기능이 동작하는 것을 확인하기 위해 별도의 test를 작성했다.
+
 ![image](https://obosa.s3.ap-northeast-2.amazonaws.com/obosa/readme/redis_test.PNG(21 kB)
 https://obosa.s3.ap-northeast-2.amazonaws.com/obosa/readme/redis_test.PNG
 )
